@@ -1,4 +1,1 @@
-body{font-family:Georgia,serif;background:#F7F1E6;color:#14110E;max-width:760px;margin:0 auto;padding:40px 24px 80px;line-height:1.65}
-h1{color:#6E1423;font-size:2.2rem;line-height:1.15}h2{color:#6E1423;margin-top:2em}
-.eyebrow{letter-spacing:.25em;font-size:.75rem;color:#C6A15B;font-weight:bold}
-a{color:#6E1423} .card{background:#EFE5D3;border:1px solid #C6A15B;padding:20px 24px;border-radius:8px}
+*{box-sizing:border-box}body{margin:0;background:#f7f1e6;color:#14110e;font-family:Georgia,'Times New Roman',serif;line-height:1.65}main{max-width:820px;margin:0 auto;padding:56px 24px 80px}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:#6e1423;font-family:Arial,sans-serif;font-size:.78rem;font-weight:700}h1{font-size:clamp(2.6rem,8vw,5rem);line-height:.95;margin:.25em 0}h2{margin-top:2em;color:#6e1423}a{color:#6e1423;text-underline-offset:3px}.card{background:#efe5d3;border:1px solid #c6a15b;padding:22px;margin:28px 0}nav{font-family:Arial,sans-serif;display:flex;flex-wrap:wrap;gap:12px 20px;margin:28px 0}.small{font-size:.95rem;color:#51473b}li{margin:.45em 0}footer{border-top:1px solid #c6a15b;margin-top:56px;padding-top:20px}
